@@ -1,0 +1,1 @@
+# Después de la aprobación de AdSense, pega aquí la línea ads.txt exacta que Google proporcione.
